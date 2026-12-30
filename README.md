@@ -3,7 +3,6 @@
 # Overview
 Developed a two-microcontroller arcade game inspired by the Stacker arcade machine. Players stack moving blocks on an 8x32 LED matrix by timing button presses to align each block with the previously completed row. The game features increasing difficulty through progressively faster block movement, win/loss detection, and LCD status updates.
 
-<img width="466" height="622" alt="image" src="https://github.com/user-attachments/assets/f15443ad-96f1-43d9-ad94-ab99e8ceb48e" />
 
 # Components 
 - Microcontrollers: PIC16F1829, ATmega328P
@@ -34,6 +33,7 @@ Developed a working arcade game that incorporates microcontroller communication,
 
 # Images
 
+<img width="466" height="622" alt="image" src="https://github.com/user-attachments/assets/f15443ad-96f1-43d9-ad94-ab99e8ceb48e" />
 
 <img width="449" height="612" alt="Screenshot 2026-12-30 at 2 11 16 AM" src="https://github.com/user-attachments/assets/da50b4c5-5b6d-4498-8776-032e898cba96" />
 
