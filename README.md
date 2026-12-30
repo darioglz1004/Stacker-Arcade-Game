@@ -27,6 +27,10 @@ Developed a two-microcontroller arcade game inspired by the Stacker arcade machi
 - Synchronized level progression between microcontrollers through UART communication.
 
 
+# Results
+Developed a working arcade game that incorporates microcontroller communication, LED matrix interfacing, and player input. The project placed 2nd in the class.
+
+
 # Images
 
 <img width="466" height="622" alt="image" src="https://github.com/user-attachments/assets/f15443ad-96f1-43d9-ad94-ab99e8ceb48e" />
@@ -41,10 +45,6 @@ Developed a two-microcontroller arcade game inspired by the Stacker arcade machi
 
 <img width="931" height="719" alt="Screenshot 2026-12-30 at 2 23 19 AM" src="https://github.com/user-attachments/assets/0925192a-72d4-44be-8767-2935e780c174" />
 
-
-
-# Results
-Developed a working arcade game that incorporates microcontroller communication, LED matrix interfacing, and player input. The project placed 2nd in the class.
 
 
 
