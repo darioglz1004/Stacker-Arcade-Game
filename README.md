@@ -39,6 +39,9 @@ Developed a two-microcontroller arcade game inspired by the Stacker arcade machi
 
 <img width="360" height="477" alt="Screenshot 2026-12-30 at 2 14 27 AM" src="https://github.com/user-attachments/assets/1be7a612-4255-4a04-b4de-b08cea4bfbdf" />
 
+<img width="530" height="691" alt="Screenshot 2026-12-30 at 2 21 40 AM" src="https://github.com/user-attachments/assets/b54accf9-3df3-49fd-ae9c-084ed204e002" />
+
+
 
 # Results
 Developed a working arcade game that incorporates microcontroller communication, LED matrix interfacing, and player input. The project placed 2nd in the class.
