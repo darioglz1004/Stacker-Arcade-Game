@@ -29,14 +29,15 @@ Developed a two-microcontroller arcade game inspired by the Stacker arcade machi
 
 # Images
 
-<img width="465" height="620" alt="Screenshot 2026-12-30 at 2 00 40 AM" src="https://github.com/user-attachments/assets/537159bb-6031-403f-aa41-1b7b3f8e3ba3" />
+<img width="466" height="622" alt="image" src="https://github.com/user-attachments/assets/f15443ad-96f1-43d9-ad94-ab99e8ceb48e" />
 
-<img width="452" height="612" alt="Screenshot 2026-12-30 at 2 04 05 AM" src="https://github.com/user-attachments/assets/667eb865-63dc-498f-b437-6e86f3e5f86c" />
+<img width="449" height="612" alt="Screenshot 2026-12-30 at 2 11 16 AM" src="https://github.com/user-attachments/assets/da50b4c5-5b6d-4498-8776-032e898cba96" />
 
-<img width="465" height="617" alt="Screenshot 2026-12-30 at 2 04 32 AM" src="https://github.com/user-attachments/assets/dd1b1457-1d5a-4fbf-8cc3-b114467a1557" />
+<img width="465" height="615" alt="Screenshot 2026-12-30 at 2 11 44 AM" src="https://github.com/user-attachments/assets/9b3c70e2-33b7-4226-92ca-74202cb1672f" />
 
+<img width="541" height="406" alt="Screenshot 2026-12-30 at 2 13 41 AM" src="https://github.com/user-attachments/assets/c7f471ad-cb57-498c-9b2a-ffc9946571f9" />
 
-
+<img width="360" height="477" alt="Screenshot 2026-12-30 at 2 14 27 AM" src="https://github.com/user-attachments/assets/1be7a612-4255-4a04-b4de-b08cea4bfbdf" />
 
 
 # Results
