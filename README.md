@@ -33,9 +33,9 @@ Developed a working arcade game that incorporates microcontroller communication,
 
 # Images
 
-<img width="449" height="612" alt="Screenshot 2026-12-30 at 2 11 16 AM" src="https://github.com/user-attachments/assets/da50b4c5-5b6d-4498-8776-032e898cba96" />
-
 <img width="465" height="615" alt="Screenshot 2026-12-30 at 2 11 44 AM" src="https://github.com/user-attachments/assets/9b3c70e2-33b7-4226-92ca-74202cb1672f" />
+
+<img width="449" height="612" alt="Screenshot 2026-12-30 at 2 11 16 AM" src="https://github.com/user-attachments/assets/da50b4c5-5b6d-4498-8776-032e898cba96" />
 
 <img width="541" height="406" alt="Screenshot 2026-12-30 at 2 13 41 AM" src="https://github.com/user-attachments/assets/c7f471ad-cb57-498c-9b2a-ffc9946571f9" />
 
