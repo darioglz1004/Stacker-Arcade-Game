@@ -39,7 +39,7 @@ Developed a two-microcontroller arcade game inspired by the Stacker arcade machi
 
 <img width="360" height="477" alt="Screenshot 2026-12-30 at 2 14 27 AM" src="https://github.com/user-attachments/assets/1be7a612-4255-4a04-b4de-b08cea4bfbdf" />
 
-<img width="530" height="691" alt="Screenshot 2026-12-30 at 2 21 40 AM" src="https://github.com/user-attachments/assets/b54accf9-3df3-49fd-ae9c-084ed204e002" />
+<img width="931" height="719" alt="Screenshot 2026-12-30 at 2 23 19 AM" src="https://github.com/user-attachments/assets/0925192a-72d4-44be-8767-2935e780c174" />
 
 
 
